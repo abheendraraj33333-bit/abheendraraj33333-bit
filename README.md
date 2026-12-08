@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**abheendraraj33333-bit/abheendraraj33333-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="./assets/abheendraraj-banner.svg" width="100%" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## 👋 Hello, I'm Abheendraraj R
+
+**Data Science Intern | Machine Learning | Artificial Intelligence**
+
+I'm a Computer Science and Engineering graduate interested in building intelligent applications using Python, Machine Learning, and Computer Vision.
+
+## 🚀 Featured Project
+
+### GestureAI – Static Gesture Recognition
+
+A machine learning-based gesture recognition application using hand landmark data and Random Forest classification.
+
+- Built using Python and Scikit-learn.
+- Developed an interactive interface using Streamlit.
+- Evaluated model performance using classification metrics.
+
+## 🛠️ Technologies & Tools
+
+Python • SQL • Pandas • NumPy • Scikit-learn • TensorFlow • OpenCV • MediaPipe • Streamlit • Flask • Git
+
+## 📫 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/abheendrarajr-one
+- Email: abheendraraj33333@gmail.com
+- GitHub: https://github.com/abheendraraj33333-bit
